@@ -2,7 +2,7 @@
 //  SceneDelegate.swift
 //  Chichibu No.1
 //
-//  Created by Ayane on 11/20/25.
+//  Created by Ayane A on 11/20/25.
 //
 
 import UIKit
